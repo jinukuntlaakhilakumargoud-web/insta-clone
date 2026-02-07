@@ -1,0 +1,5 @@
+{
+  "name": "InstaGen AI",
+  "description": "An AI-powered Instagram clone where you can browse a feed and generate amazing images and captions using Google Gemini.",
+  "requestFramePermissions": []
+}
